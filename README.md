@@ -1,4 +1,4 @@
-SLE manuscript revision - Python analysis code
+Python analysis code
 ==============================================
 
 Files
@@ -50,9 +50,5 @@ internal nested-CV results are conditional on this fixed four-gene feature set. 
 external validation is therefore the principal evidence for cross-cohort generalizability.
 
 -------------------------------------------------------------------------------------------
-Authors
-Hafez Hedayati 
-Arman Rahimi 
-Omid Hamidi 
-Saeid Afshar 
-Mahdi Taghadosi 
+Authors:
+Hafez Hedayati-Arman Rahimi-Omid Hamidi-Saeid Afshar-Mahdi Taghadosi 
