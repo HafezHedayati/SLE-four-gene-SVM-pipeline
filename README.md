@@ -3,13 +3,13 @@ Python analysis code
 
 Files
 -----
-01_full_reanalysis.py
+01_full_reanalysis.py (Exploratory / Sensitivity Analysis)
     Broad revision reanalysis used for the manuscript, including nested CV,
     external validation, single-gene/simple-score comparisons, GSE81622
     lupus-nephritis subgroup analysis, Sjogren specificity analysis, and
     supporting tables/figures.
 
-02_final_svm_roc_pipeline.py
+02_final_svm_roc_pipeline.py (Main Manuscript Pipeline)
     Clean final SVM/ROC pipeline for the manuscript's Table 4 and ROC curves.
     This is the main file to cite/use for the revised ML analysis.
 
@@ -50,5 +50,10 @@ internal nested-CV results are conditional on this fixed four-gene feature set. 
 external validation is therefore the principal evidence for cross-cohort generalizability.
 
 -------------------------------------------------------------------------------------------
-Authors:
-Hafez Hedayati-Arman Rahimi-Omid Hamidi-Saeid Afshar-Mahdi Taghadosi 
+Authors
+-------
+- Hafez Hedayati
+- Arman Rahimi
+- Omid Hamidi
+- Saeid Afshar
+- Mahdi Taghadosi 
